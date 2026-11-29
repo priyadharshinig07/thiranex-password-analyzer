@@ -1,0 +1,14 @@
+VULNERABILITY SCAN REPORT
+Target   : 127.0.0.1
+Generated: 2026-11-29 12:52:36
+Open ports found: 2
+
+Port 135 - banner: (no banner)
+    [ok] no issues detected
+
+Port 445 - banner: (no banner)
+    [!] Risky service: SMB, frequent target for worms/ransomware
+
+Total issues: 1
+Recommendations: close unused ports, disable plain-text
+protocols, patch outdated software, restrict exposure with a firewall.
